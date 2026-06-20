@@ -1,0 +1,20 @@
+{
+  "name": "@bobfromarcher/dnsward",
+  "publishConfig": { "access": "public" },
+  "version": "1.0.0",
+  "description": "Audit the DNS health of a domain: A/AAAA, NS count and diversity, SOA timer sanity (RFC 1912), CAA, apex CNAME, TTL, and DNSSEC. Scored, with fixes. Zero dependencies.",
+  "bin": { "dnsward": "bin/dnsward.js" },
+  "main": "bin/dnsward.js",
+  "scripts": { "test": "node test/test.js", "start": "node bin/dnsward.js" },
+  "keywords": [
+    "dns", "dnssec", "soa", "ns", "caa", "ttl", "health", "audit",
+    "domain", "infrastructure", "cli", "zero-dependency", "devtools"
+  ],
+  "author": "bobfromarcher",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/bobfromarcher/dnsward.git" },
+  "bugs": { "url": "https://github.com/bobfromarcher/dnsward/issues" },
+  "homepage": "https://github.com/bobfromarcher/dnsward#readme",
+  "engines": { "node": ">=16" },
+  "files": ["bin/", "README.md", "LICENSE"]
+}

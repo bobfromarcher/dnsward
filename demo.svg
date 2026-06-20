@@ -1,0 +1,31 @@
+<svg width="703" height="408" viewBox="0 0 703 408" xmlns="http://www.w3.org/2000/svg" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" role="img" aria-label="Terminal demo: dnsward cloudflare.com">
+<style>
+.ln{opacity:0;animation:rise .32s ease forwards}
+@keyframes rise{from{opacity:0}to{opacity:1}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+.cur{animation:blink 1.1s step-end infinite}
+</style>
+<rect x="0" y="0" width="703" height="408" rx="10" fill="#0d1117" stroke="#30363d"/>
+<rect x="0" y="0" width="703" height="32" rx="10" fill="#161b22"/>
+<rect x="0" y="20" width="703" height="12" fill="#161b22"/>
+<circle cx="18" cy="16" r="5" fill="#ff5f56"/><circle cx="36" cy="16" r="5" fill="#ffbd2e"/><circle cx="54" cy="16" r="5" fill="#27c93f"/>
+<text x="351.5" y="20" fill="#7d8590" text-anchor="middle" font-size="12">dnsward cloudflare.com</text>
+<text xml:space="preserve" x="18" y="69"><tspan fill="#3fb950">$ </tspan><tspan fill="#e6edf3">dnsward cloudflare.com</tspan></text>
+<rect class="cur" x="211.8" y="57.0" width="7.5" height="15" fill="#c9d1d9"/>
+<text class="ln" xml:space="preserve" x="18" y="88" fill="#39c5cf" style="animation-delay:0.35s">  ● dnsward  cloudflare.com</text>
+<text class="ln" xml:space="preserve" x="18" y="107" fill="#c9d1d9" style="animation-delay:0.47s">  ────────────────────────────────────────────────</text>
+<text class="ln" xml:space="preserve" x="18" y="126" fill="#c9d1d9" style="animation-delay:0.59s">  grade B   score 82/100</text>
+<text class="ln" xml:space="preserve" x="18" y="145" fill="#c9d1d9" style="animation-delay:0.71s"> </text>
+<text class="ln" xml:space="preserve" x="18" y="164" fill="#3fb950" style="animation-delay:0.83s">  ✓ Apex address           104.16.133.229, 104.16.132.229 / 2 AAAA</text>
+<text class="ln" xml:space="preserve" x="18" y="183" fill="#3fb950" style="animation-delay:0.95s">  ✓ Apex is not a CNAME    ok</text>
+<text class="ln" xml:space="preserve" x="18" y="202" fill="#3fb950" style="animation-delay:1.07s">  ✓ www resolves           104.16.124.96</text>
+<text class="ln" xml:space="preserve" x="18" y="221" fill="#3fb950" style="animation-delay:1.19s">  ✓ Nameservers            5: ns3.cloudflare.com, ns4.cloudflare.com, ns5.cloudflar…</text>
+<text class="ln" xml:space="preserve" x="18" y="240" fill="#c9d1d9" style="animation-delay:1.31s">  ! Nameserver diversity   all nameservers share one zone</text>
+<text class="ln" xml:space="preserve" x="18" y="259" fill="#c9d1d9" style="animation-delay:1.43s">      fix: Spread nameservers across providers or networks for resilience.</text>
+<text class="ln" xml:space="preserve" x="18" y="278" fill="#3fb950" style="animation-delay:1.55s">  ✓ SOA record             serial 2407081620</text>
+<text class="ln" xml:space="preserve" x="18" y="297" fill="#c9d1d9" style="animation-delay:1.67s">  ! SOA timers             expire 604800s (recommend 1209600-2419200)</text>
+<text class="ln" xml:space="preserve" x="18" y="316" fill="#c9d1d9" style="animation-delay:1.79s">      fix: Adjust the SOA timers toward the recommended ranges.</text>
+<text class="ln" xml:space="preserve" x="18" y="335" fill="#3fb950" style="animation-delay:1.91s">  ✓ CAA records            mailto:tls-abuse@cloudflare.com, comodoca.com</text>
+<text class="ln" xml:space="preserve" x="18" y="354" fill="#3fb950" style="animation-delay:2.03s">  ✓ Apex TTL               185s</text>
+<text class="ln" xml:space="preserve" x="18" y="373" fill="#3fb950" style="animation-delay:2.15s">  ✓ DNSSEC                 signed (DNSKEY present)</text>
+</svg>
